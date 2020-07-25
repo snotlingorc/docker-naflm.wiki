@@ -19,3 +19,4 @@ For those that want to know what all these abbreviations mean:
 
 And finally
 * [Release Notes and Change Log](Change-Log)
+* [Getting Help](Help)
