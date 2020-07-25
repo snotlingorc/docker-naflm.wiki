@@ -2,7 +2,7 @@
 
 ## Welcome to the NAFLM wiki!
 
-NAFLM (Nuffle Amorical Football League Manager) is a web-based tool to manage turnaments, matches and teams.
+NAFLM (Nuffle Amorical Football League Manager) is a web-based tool to manage tournaments, matches and teams for the game of BloodBowl.
 It was designed and developed to give League Commissioners an easy way to track and keep stats on various aspects of the games as they are played.
  
 My hope is that this will become a repository of knowledge for both League Commissioners and software developers. Feel free to add/edit/move things as you please!
