@@ -1,10 +1,11 @@
 NAFLM Installaion Guide
 
-Copy files to the webroot of you hosting provider
+Copy files to the webroot of you hosting provider. How to do this will depend on your hosting system. It is beyond the scope of this document.
 
-Create the database
+Create the database, the process for doing this will depend on your hosting provider. Some will give you access to phpMyAdmin, in which case, log in the console and create the user and database. The details are beyond the scope of this document.
+  
 
-Edit settings.php following is [guide](settings) and enter the database settings:
+Edit settings.php and enter the database settings:
 ```
 $db_name   = 'obblmdb';
 $db_user   = 'root';
