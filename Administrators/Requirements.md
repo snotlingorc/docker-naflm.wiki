@@ -3,7 +3,7 @@
 ## Updated for NAFLM 1.1/Spike 9.1
 
 NAFLM (OBBLM) is a web application. This means you need a webserver to run the application.
-If you wish to install OBBLM locally on your computer you will need to install PHP, MySQL and Apache
+If you wish to install NAFLM locally on your computer you will need to install PHP, MySQL and Apache
 
 •	For Windows 10 in either 64bit or 32bit try [http://www.wampserver.com/en/](http://www.wampserver.com/en/).  
 •	For Linux install the LAMP package
@@ -20,9 +20,6 @@ The NAF currently hosts OBBLM at [thenaf.obblm.com](thenaf.obblm.com).
 Hosting OBBLM yourself also requires you to be able to edit some of the files needed to run and install OBBLM.  To do so you will need to have a small understanding on how to edit these files.
 
 Pre-installed OBBLM paid hosting is available at [http://mercuryvps.com](http://mercuryvps.com). 
-
-## Using this Wiki
-This Wiki is meant for use by either the Global Commissioner and or a local League Commissioner, down to the your Coachs.  It contains the basics to setup a league and create organised play.  Everything referenced in this document is found in the Admin menu or on the server.  The other menu’s will be contained in a later manual for users that will go through the additional menus of NAFLM.
 
 ## Before you install…
 … make sure you are aware of your options.  This version of NAFLM (OBBLM) has delivered changes that make a multi league solution not only possible, but perhaps also the best solution for many leagues out there, with distinct advantages over self-hosting.  If you are not sure that self-hosting is for you, read up on the NAF Hosted Leagues section later in this wiki.

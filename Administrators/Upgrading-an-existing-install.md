@@ -1,5 +1,7 @@
+# Upgrading NAFLM to the Latest Version
+
 ## Warning
-**Some of the steps below if not completed correctly could corrupt your OBBLM/NAFLM database and make it not only unusable, but render your existing history unusable, it is for this reason we ask you to back up.**
+**Some of the steps below, if not completed correctly, could corrupt your OBBLM/NAFLM database and make it not only unusable, but render your existing history unusable, it is for this reason we ask you to back up.**
 
 ## Basic Steps
 1. Back up install directory

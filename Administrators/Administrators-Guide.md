@@ -8,4 +8,4 @@ Topics to include
 * User Management
 * Team and Coach Management
 * Importing teams
-* Games Rule sets
+* Games Rule set information
