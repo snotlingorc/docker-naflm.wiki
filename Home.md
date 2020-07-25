@@ -1,4 +1,4 @@
 Welcome to the docker-naflm wiki!
 
-* [test](test/test.md)
-* [test2](test2.md)
+* [test](test/test)
+* [test2](test2)
