@@ -1,7 +1,7 @@
 # NAFLM Change log
 
 ## 9.1 Change log - NAFLM 1.1, Spike 9.1
--corrected  lang\translations.xml caused an error with the Bombardier skill
+corrected  lang\translations.xml caused an error with the Bombardier skill
 
 ## 9.0 Change log 
 ### Installer

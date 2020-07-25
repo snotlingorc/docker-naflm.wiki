@@ -2,9 +2,9 @@
 
 Topics to include
 * [Requirements](Requirements)
-* Installation of NAFLM
+* [Installation of NAFLM](installation)
 * [Upgrading NAFLM to the latest version](Upgrading-an-existing-install)
-* Customizable settings in the code
+* [Customizable settings in the code](settings)
 * User Management
 * Team and Coach Management
 * Importing teams
