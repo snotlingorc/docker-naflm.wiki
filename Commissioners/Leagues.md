@@ -1,11 +1,18 @@
-
 Firstly, select the ‘Admin’ menu
+
+![](images/CL-1.png)
 
 Then go down to ‘Leagues, Divisions & Tournaments’
 
+![](images/CL-2.png)
+
 Select the League option, so we can create the first league.
 
+![](images/CL-3.png)
+
 Under the Create League you enter the league name and Location
+
+![](images/CL-4.png)
 
 Note that the location field is a free text field and is used in the generation of regional based menus
 (for multi league systems). Switching it on and off for your install is covered under the Advanced

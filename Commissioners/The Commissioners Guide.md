@@ -13,4 +13,3 @@ Conferences might also be right for your league.
 * [Conference Administration](Conferences-Optional)
 * [Scheduling Matches](Scheduling-Matches)
 * [Reviewing the Schedules](Reviewing-the-Schedules)
-* [The Selected Option](The-Selected-Option)
