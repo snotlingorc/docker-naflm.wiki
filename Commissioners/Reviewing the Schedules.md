@@ -1,4 +1,3 @@
-## Reviewing the Schedules
 
 To view the games scheduled you can see them under: League Menu -> upcoming Matches
 

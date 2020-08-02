@@ -1,6 +1,3 @@
-# Commissioner's Guide to NAFLM
-
-## League, Divisions, Tournaments and Conferences
 
 The League, Divisions and Tournaments section of the admin menu, is where we can create
 additional Leagues and Divisions (as we did when we setup the first League and division during the

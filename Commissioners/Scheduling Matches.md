@@ -1,4 +1,3 @@
-## Schedule matches
 
 Now that we have created the league structure that we want, and Coaches have entered teams
 information we can start adding teams to tournaments and run up a schedule. (for Round Robin

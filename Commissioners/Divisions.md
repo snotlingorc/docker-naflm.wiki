@@ -1,4 +1,3 @@
-## Divisions
 
 Once the League Name and location has been entered please click ‘Create’
 

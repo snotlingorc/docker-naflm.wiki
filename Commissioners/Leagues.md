@@ -1,4 +1,3 @@
-## League
 
 Firstly, select the ‘Admin’ menu
 

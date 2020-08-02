@@ -1,4 +1,3 @@
-## Tournaments
 
 A Tournament is a container in which games can be created – it might help to think of it a season of
 Blood Bowl, or if divisions are being used for seasons, perhaps as a phase within a multi-stage
@@ -17,7 +16,7 @@ schedule their own matches, or schedule matches within the division for them.
 
 We need to create a tournament within a pre-existing division first.
 
-Create Tournament
+### Create Tournament
 
 In this example, we will create a tournament within each division to represent each season. Note
 that creating the Tournament using this method is only used for Free-for-All tournaments. Don’t use
@@ -51,7 +50,7 @@ We will choose round robin, and uncheck “Coaches may schedule their own matche
 
 Then we hit “Create” and we are done.
 
-Modify Tournament
+### Modify Tournament
 
 If you have made a mistake, not to worry, you can modify the tournament later.
 
@@ -59,7 +58,7 @@ It has the same options as the creation, but here you can change an already crea
 
 Again, don’t create a Round Robin here, it is best done from the Scheduler
 
-Tournament deletion
+### Tournament deletion
 
 This Feature is only available to Global Commissioners; it is very dangerous to delete a tournament
 that has data in it.

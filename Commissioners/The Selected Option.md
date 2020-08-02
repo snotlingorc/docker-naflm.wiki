@@ -1,4 +1,3 @@
-### The Selected Option
 
 When the option you wish to view has been selected, NAFLM will filter out all the other games and
 just display according to the level of filtering you have chosen.

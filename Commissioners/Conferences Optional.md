@@ -1,4 +1,3 @@
-## Conferences (Optional)
 
 Just as some North American sports split a single league into a smaller number of conferences, the
 same functionality is available in OBBLM for leagues that operate a similar model.
