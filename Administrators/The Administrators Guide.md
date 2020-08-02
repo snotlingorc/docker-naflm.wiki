@@ -7,7 +7,7 @@ Topics to include
 * [User Management](User-Management)
 * [Coaches and Team Management](Coaches-and-Team-Management)
 * [Logs and Troubleshooting](Logs-and-Troubleshooting)
-* [NAF Hosted Leagues](NAF-Hoosted-Leagues)
+* [NAF Hosted Leagues](NAF-Hosted-Leagues)
 * [Advanced Settings](Advanced-Settings)
 --
 
