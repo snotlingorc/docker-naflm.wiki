@@ -1,5 +1,5 @@
 # Getting Help
-We want to amek is easy for users and contributers to talk, connect and share aideas.
+We want to make is easy for users and contributors to talk, connect and share ideas.
 Here are the main channels we are currently using.
 
 ## Discord
