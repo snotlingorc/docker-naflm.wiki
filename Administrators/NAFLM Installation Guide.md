@@ -124,7 +124,9 @@ array('+field1', '-field2', '+field3');
 ```
 This should be:
 > Sort first by least of field1
+>
 > Sort secondly by most of field2
+>
 > Sort at last by least of field3
 
 Note: "+" prefix indicates least of (ascending) and "-" most of (descending). You may NOT omit the
