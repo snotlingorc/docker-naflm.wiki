@@ -11,7 +11,7 @@ The following Guides should help you no matter what your involvement is
 
 | Administrator | Commissioner | Coach | Developer|
 |---------------|--------------|-------|----------|
-|[Administrator's Guide to NAFLM](Administrators-Guide) | [Commissioner's Guide to NAFLM](Commissioners-Guide) |[Coaches Guide to NAFLM](Coaches-Guide) | [Developer's Guide to NAFLM](Developers-Guide) |
+|[Administrator's Guide to NAFLM](Administrators-Guide) | [Commissioner's Guide to NAFLM](The Commissioners Guide) |[Coaches Guide to NAFLM](Coaches-Guide) | [Developer's Guide to NAFLM](Developers-Guide) |
 |Administration and installation of NAFLM | Setting up Matches and Tournaments | Adding and working with your team | Information on Developing and contributing to the project. 
 
 For those that want to know what all these abbreviations mean: 
