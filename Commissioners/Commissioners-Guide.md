@@ -10,10 +10,10 @@ We can also create Tournaments, which are necessary to schedule matches between 
 league. If you have a cross-over divisional structure, like North American Professional sports, then
 Conferences might also be right for your league.
 
-* [Leagues](Leagues.md)
-* [Divisions](Divisions.md)
-* [Tournaments](Tournaments.md)
-* [Conference Administration](Conferences.md)
-* [Scheduling Matches](Schedule_matches.md)
-* [Reviewing the Schedules](Reviewing_Schedules.md)
-* [The Selected Option](Selected_Option.md)
+* [Leagues](Leagues)
+* [Divisions](Divisions)
+* [Tournaments](Tournaments)
+* [Conference Administration](Conferences)
+* [Scheduling Matches](Schedule_matches)
+* [Reviewing the Schedules](Reviewing_Schedules)
+* [The Selected Option](Selected_Option)
