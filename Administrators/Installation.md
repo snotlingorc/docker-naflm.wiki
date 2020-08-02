@@ -1,4 +1,4 @@
-NAFLM Installaion Guide
+NAFLM Installation Guide
 
 Copy files to the webroot of you hosting provider. How to do this will depend on your hosting system. It is beyond the scope of this document.
 
