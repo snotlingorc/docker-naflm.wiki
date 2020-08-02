@@ -108,11 +108,9 @@ This will display below the coach’s name all access levels granted so far.
 You can see that this coach has Global Commissioner permissions, as well as acting as a local
 commissioner to two leagues.
 
-![](images/AU-14.png)
-
 For a regular coach:
 
-![](images/AU-15.png)
+![](images/AU-14.png)
 
 The standard Global setting is “No global rights” and the coach has access to Local League as a
 Regular coach; in this case it is just one league. The permissions for this coach can be changed using
@@ -123,18 +121,19 @@ the step described above.
 If you must add or remove a coach from being a global commissioner, you can do that in the Change
 Global Access Level section.
 
-![](images/AU-16.png)
+![](images/AU-15.png)
 
 Enter the coach’s name and choose to add or remove from the drop-down box
 
-![](images/AU-17.png)
+![](images/AU-16.png)
 
 Once selected click “Change GLOBAL access”
-![](images/AU-18.png)
+
+![](images/AU-17.png)
 
 The changes are displayed in the “Display coach access levels” box.
 
-![](images/AU-19.png)
+![](images/AU-18.png)
 
 This will tell you what has been changed about the coach.
 
@@ -144,7 +143,7 @@ If a coach has forgotten their password, a Global Commissioner can reset the pas
 
 Enter the Coaches name and new Password, and then click “Change Password”.
 
-![](images/AU-20.png)
+![](images/AU-19.png)
 
 ### Activate Users
 
@@ -152,7 +151,7 @@ When users have registered to be coaches in either league the local commissioner
 via email. Also, in the User Management admin section, Global Commissioners can see inactivated
 Coaches and activate them with the click of a button.
 
-![](images/AU-21.png)
+![](images/AU-20.png)
 
 To activate the coach just click “Activate”, and now the Coach is a coach in the league they selected
 during their registration.
