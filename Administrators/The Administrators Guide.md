@@ -3,7 +3,8 @@
 It is suggested that you follow these in order as they appear here.
 
 * [Requirements](Requirements)
-* [Installation of NAFLM](Installation)
+* [NAFLM Installation Guide](NAFLM-Installation-Guide)
+* [NAFLM Basic Settings Guide](NAFLM-Basic-Settings-Guide)
 * [Admin Management](Admin-Management)
 * [User Management](User-Management)
 * [Coaches and Team Management](Coaches-and-Team-Management)
