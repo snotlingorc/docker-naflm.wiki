@@ -8,7 +8,7 @@ Once we have created our first league, we can create Divisions.
 
 ![](images/CD-3.png)
 
-![](images/CD_4.png)
+![](images/CD-4.png)
 
 We have created two divisions here, ‘Gold’ and ‘Silver’. For your own install, you can call them
 anything you like, and you can have as many as you like. Once these have been created, you can
